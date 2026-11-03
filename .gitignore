@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+.AppleDouble
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+
+# Dependencies
+node_modules/
+
+# Local environment and secrets
+.env
+.env.local
+.env.*.local
