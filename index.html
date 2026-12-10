@@ -83,6 +83,15 @@
     ul.alumni-names > li { position: relative; padding-left: 1em; }
     ul.alumni-names > li::before { content: "-"; position: absolute; left: 0; }
   </style>
+
+  <style>
+    /* In-page year links; wrap naturally on narrow screens. */
+    .publication-year-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: -15px 0 24px; }
+    .publication-year-nav a { display: inline-block; padding: 7px 12px; border: 1px solid #ccc; border-radius: 3px; }
+    .publication-year-nav a:hover { background-color: #f5f5f5; }
+    .publication-year-nav a:focus-visible { outline: 2px solid #337ab7; outline-offset: 2px; }
+    @media print { .publication-year-nav { display: none; } }
+  </style>
 </head>
 <body>
 
@@ -352,7 +361,24 @@
                        <a href="#top">Back to top</a>
             
                        <h3 class="subsection-heading full-publications-heading">Full list of Publications</h3>
-                       <h4 class="publication-year">2026</h4>
+                       <!-- Publication-year navigation: keep these links in sync with the year headings. -->
+                       <nav class="publication-year-nav" aria-label="Publication years">
+                         <a href="#publications-2026">2026</a>
+                         <a href="#publications-2025">2025</a>
+                         <a href="#publications-2024">2024</a>
+                         <a href="#publications-2023">2023</a>
+                         <a href="#publications-2022">2022</a>
+                         <a href="#publications-2021">2021</a>
+                         <a href="#publications-2020">2020</a>
+                         <a href="#publications-2019">2019</a>
+                         <a href="#publications-2018">2018</a>
+                         <a href="#publications-2017">2017</a>
+                         <a href="#publications-2016">2016</a>
+                         <a href="#publications-2015">2015</a>
+                         <a href="#publications-2014">2014</a>
+                         <a href="#publications-2005-2013">2005-2013</a>
+                       </nav>
+                       <h4 class="publication-year" id="publications-2026">2026</h4>
 <ol reversed start="129" class="publication-list">
 <li>Inverse barocaloric effect in ferroelectric PbTiO<sub>3</sub> from machine-learning molecular dynamics
                          <br><span class="publication-authors"><b>Shuai Gu</b>, Lianhua He*, and <b>Bin Xu*</b></span>
@@ -383,7 +409,7 @@
                          <br><a href="https://doi.org/10.1103/hh37-m1lt" target="_blank"> Phys. Rev. Lett. 136, 106102 (2026) <b>Editor's Suggestion</b></a>
                          </li>
 </ol>
-<h4 class="publication-year">2025</h4>
+<h4 class="publication-year" id="publications-2025">2025</h4>
 <ol reversed start="122" class="publication-list">
 <li>Antiferroelectricity in BiFeO3 Thin Films
                          <br><span class="publication-authors"><b>Menghui Xia</b>, Sukriti Mantri*, L. Bellaiche, and <b>Bin Xu*</b></span>
@@ -426,7 +452,7 @@
                          <br><a href="https://doi.org/10.1002/adma.202413708" target="_blank"> Adv. Mater. 37, 2413708 (2025) </a>
                          </li>
 </ol>
-<h4 class="publication-year">2024</h4>
+<h4 class="publication-year" id="publications-2024">2024</h4>
 <ol reversed start="112" class="publication-list">
 <li>Superorders and terahertz acoustic modes in multiferroic BiFeO3/LaFeO3 superlattices
                          <br><span class="publication-authors">R. Gu, R. Xu, F. Delodovici, B. Carcan, M. Khiari, G. Vaudel, V. Juvé, M. Weber, A. Poirier, P. Nandi, <b>B. Xu</b>, V. E. Gusev, L. Bellaiche, C. Laulhé, N. Jaouen, P. Manuel, B. Dkhil, C. Paillard*, L. Yedra*, H. Bouyanfif*, P. Ruello*</span>
@@ -481,7 +507,7 @@
                          <br><a href="https://www.sciencedirect.com/science/article/pii/S0079642523001639" target="_blank"> Prog. Mater. Sci. 142, 101231 (2024) </a>
                          </li>
 </ol>
-<h4 class="publication-year">2023</h4>
+<h4 class="publication-year" id="publications-2023">2023</h4>
 <ol reversed start="99" class="publication-list">
 <li>Low voltage-driven high-performance thermal switching in antiferroelectrics PbZrO3 thin films
 			 <br><span class="publication-authors">Chenhan Liu#, Yangyang Si#, Hua Zhang#, Chao Wu, Shiqing Deng, Yongqi Dong, Yijie Li, Meng Zhuo, <b>Ningbo Fan</b>, <b>Bin Xu</b>, Ping Lu, Lifa Zhang, Xi Lin, Xingjun Liu, Juekuan Yang, Zhenlin Luo, Sujit Das, Laurent Bellaiche, Yunfei Chen*, and Zuhuang Chen*</span>
@@ -528,7 +554,7 @@
                          <br><a href="https://doi.org/10.1016/j.apcatb.2023.122438" target="_blank"> Applied Catalysis B: Environmental 327, 122438 (2023) </a>
                          </li>
 </ol>
-<h4 class="publication-year">2022</h4>
+<h4 class="publication-year" id="publications-2022">2022</h4>
 <ol reversed start="88" class="publication-list">
 <li>Origin of negative electrocaloric effect in Pnma-type antiferroelectric perovskites
 			 <br><span class="publication-authors"><b>Ningbo Fan</b>, Jorge Íñiguez, L. Bellaiche, and <b>Bin Xu*</b></span>
@@ -599,7 +625,7 @@
                          <br><a href="https://www.nature.com/articles/s41563-021-01098-w" target="_blank"> Nat. Mater. 21, 74 (2022)</a>
                          </li>
 </ol>
-<h4 class="publication-year">2021</h4>
+<h4 class="publication-year" id="publications-2021">2021</h4>
 <ol reversed start="71" class="publication-list">
 <li>Finite-Temperature Dynamics in Cesium Lead Iodide Halide Perovskite
                          <br><span class="publication-authors"><b>Xin Wang</b>, Kinnary Patel, Sergey Prosandeev, <b>Yehui Zhang</b>, Chonggui Zhong*, <b>Bin Xu*</b>, Laurent Bellaiche</span>
@@ -634,7 +660,7 @@
                          <br><a href="https://www.nature.com/articles/s41563-020-00875-3" target="_blank"> Nat. Mater. 20, 612 (2021)</a>
                          </li>
 </ol>
-<h4 class="publication-year">2020</h4>
+<h4 class="publication-year" id="publications-2020">2020</h4>
 <ol reversed start="63" class="publication-list">
 <li>Thermoelectric properties of elemental metals from first principles electron-phonon coupling
                          <br><span class="publication-authors"><b>Bin Xu*</b>, Marco Di Gennaro, and Matthieu J. Verstraete</span>
@@ -677,7 +703,7 @@
                          <br><a href="https://www.nature.com/articles/s41586-019-1845-4" target="_blank">  Nature 577, 47 (2020)</a>
                          </li>
 </ol>
-<h4 class="publication-year">2019</h4>
+<h4 class="publication-year" id="publications-2019">2019</h4>
 <ol reversed start="53" class="publication-list">
 <li>Temperature dependency of polar modes in hybrid improper ferroelectrics
                          <br><span class="publication-authors">Kinnary Patel, Sergey Prosandeev, <b>Bin Xu</b>, and L. Bellaiche*</span>
@@ -720,7 +746,7 @@
                          <br><a href="https://doi.org/10.1002/adfm.201806399" target="_blank">Adv. Funct. Mater. 29, 1806399 (2019)</a>
                          </li>
 </ol>
-<h4 class="publication-year">2018</h4>
+<h4 class="publication-year" id="publications-2018">2018</h4>
 <ol reversed start="43" class="publication-list">
 <li>Revisiting spin cycloids in multiferroic BiFeO3
                          <br><span class="publication-authors"><b>Bin Xu</b>, Bertrand Dupé, Changsong Xu, Hongjun Xiang, and L. Bellaiche</span>
@@ -759,7 +785,7 @@
                          <br><a href="http://pubs.rsc.org/en/content/articlehtml/2017/cp/c7cp06117j" target="_blank">Phys. Chem. Chem. Phys. 20, 1575 (2018)</a>
                          </li>
 </ol>
-<h4 class="publication-year">2017</h4>
+<h4 class="publication-year" id="publications-2017">2017</h4>
 <ol reversed start="34" class="publication-list">
 <li>Tunable Magnetism and Extraordinary Sunlight Absorbance in Indium Triphosphide Monolayer
                          <br><span class="publication-authors">Naihua Miao, <b>Bin Xu</b>, Nicholas C Bristowe, Jian Zhou, Zhimei Sun*</span>
@@ -794,7 +820,7 @@
                          <br><a href="http://onlinelibrary.wiley.com/doi/10.1002/adfm.201604513/abstract" target="_blank">Adv. Funct. Mater. 27, 1604513 (2017)</a>
                          </li>
 </ol>
-<h4 class="publication-year">2016</h4>
+<h4 class="publication-year" id="publications-2016">2016</h4>
 <ol reversed start="26" class="publication-list">
 <li>Pinched hysteresis loop in defect-free materials
                          <br><span class="publication-authors"><b>Bin Xu</b>, Charles Paillard, Brahim Dkhil and L. Bellaiche</span>
@@ -845,7 +871,7 @@
                          <br><a href="http://aip.scitation.org/doi/full/10.1063/1.4944558" target="_blank">Appl. Phys. Rev. 3 011106 (2016)</a>
                          </li>
 </ol>
-<h4 class="publication-year">2015</h4>
+<h4 class="publication-year" id="publications-2015">2015</h4>
 <ol reversed start="14" class="publication-list">
 <li>Hybrid Improper Ferroelectricity in multiferroic superlattices: Finite-temperature Properties and Electric-field-driven Switching of Polarization and Magnetization
                          <br><span class="publication-authors"><b>Bin Xu</b>, Dawei Wang, Hong Jian Zhao, Jorge Íñiguez, Xiang Ming Chen, and Laurent Bellaiche</span>
@@ -864,7 +890,7 @@
                          <br><a href="http://link.aps.org/doi/10.1103/PhysRevB.91.014105" target="_blank">Phys. Rev. B 91 014105 (2015)</a>
                          </li>
 </ol>
-<h4 class="publication-year">2014</h4>
+<h4 class="publication-year" id="publications-2014">2014</h4>
 <ol reversed start="10" class="publication-list">
 <li>First Principles explanation of the positive Seebeck coefficient of lithium
                          <br><span class="publication-authors"><b>Bin Xu</b> and Matthieu J. Verstraete</span>
@@ -879,7 +905,7 @@
                          <br><a href="http://iopscience.iop.org/article/10.1088/0953-8984/26/3/035401" target="_blank">J. Phys.: Condens. Matter. 26(3) 035401 (2014)</a>
                          </li>
 </ol>
-<h4 class="publication-year">2005-2013</h4>
+<h4 class="publication-year" id="publications-2005-2013">2005-2013</h4>
 <ol reversed start="7" class="publication-list">
 <li>First-principles study of transport properties in Os and OsSi
                          <br><span class="publication-authors"><b>Bin Xu</b> and Matthieu J. Verstraete</span>
@@ -971,6 +997,20 @@
                          <li><a href="https://romerogroup.github.io/pyprocar/" target="_blank">PyProcar</a></li>
                          <li><a href="https://www.secondprinciples.unican.es" target="_blank">SCALEUP</a></li>
                          <li><a href="https://apps.automeris.io/wpd/" target="_blank">WebPlotDigitizer</a></li>
+                       </ul>
+
+                       <!-- Machine-learning interatomic potentials -->
+                       <h3 class="subsection-heading" id="mlip">MLIP (Machine-Learning Interatomic Potentials)</h3>
+                       <p>MLIP frameworks support training potentials for selected systems; universal MLIPs are pretrained across broad chemical spaces. Some projects provide both.</p>
+                       <ul>
+                         <li><a href="https://github.com/deepmodeling/deepmd-kit" target="_blank" rel="noopener">DeePMD-kit (DeepMD)</a> — <b>MLIP framework; pretrained models available</b>: Training and deployment of Deep Potential models, including pretrained DPA foundation models.</li>
+                         <li><a href="https://github.com/mir-group/allegro" target="_blank" rel="noopener">Allegro</a> — <b>MLIP framework</b>: Local equivariant potentials for scalable atomistic simulations, built within the NequIP framework.</li>
+                         <li><a href="https://github.com/mir-group/nequip" target="_blank" rel="noopener">NequIP</a> — <b>MLIP framework; universal models available</b>: Equivariant neural-network potentials, with tools for custom training and pretrained foundation models.</li>
+                         <li><a href="https://github.com/ACEsuit/mace" target="_blank" rel="noopener">MACE</a> — <b>MLIP framework; universal models available</b>: Equivariant message-passing potentials for custom training and pretrained models such as MACE-MP.</li>
+                         <li><a href="https://github.com/CederGroupHub/chgnet" target="_blank" rel="noopener">CHGNet</a> — <b>Universal MLIP</b>: Pretrained charge-informed graph neural-network potential for materials, with magnetic-moment predictions.</li>
+                         <li><a href="https://github.com/materialyzeai/matgl" target="_blank" rel="noopener">M3GNet / MatGL</a> — <b>Universal MLIP; training framework</b>: Pretrained M3GNet materials potentials and the MatGL library for developing graph-based models.</li>
+                         <li><a href="https://github.com/facebookresearch/fairchem" target="_blank" rel="noopener">UMA / FAIRChem</a> — <b>Universal MLIP</b>: Pretrained atomistic models covering materials, molecules, and catalysis through task-specific predictions.</li>
+                         <li><a href="https://github.com/brucefan1983/GPUMD" target="_blank" rel="noopener">NEP / GPUMD</a> — <b>MLIP framework; universal models available</b>: Neuroevolution potentials for GPU-accelerated molecular dynamics; includes universal models such as NEP89.</li>
                        </ul>
 
                        <h3 class="subsection-heading">Database</h3>
