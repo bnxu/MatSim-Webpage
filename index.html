@@ -76,6 +76,13 @@
     /* Recruitment headings sit directly above their introductory text. */
     .recruitment-section .subsection-heading { margin-bottom: 0; }
   </style>
+
+  <style>
+    /* Compact hyphen lists under the three alumni degree headings. */
+    ul.alumni-names { list-style: none; padding-left: 0; }
+    ul.alumni-names > li { position: relative; padding-left: 1em; }
+    ul.alumni-names > li::before { content: "-"; position: absolute; left: 0; }
+  </style>
 </head>
 <body>
 
@@ -212,17 +219,66 @@
 
           </div>
           <!-- People -->
-          <div class="col-md-12" >  
-            <h2 class="section-heading" id="people">成员|People</h2>
-            
-                <ul>
-                    <li><b>课题组负责人:</b> 许彬（教授） | <b>PI:</b> Prof. Bin XU</li>
-                    <li><b>在读博士生:</b> 马雪 彭岩 | <b>Ph.D. student:</b> Xue MA, Yan PENG</li>
-                    <li><b>在读硕士生:</b> 陈诗巍 俞泓泽 顾帅 王义萱 黄湘 齐鹤静 | <b>Master student:</b> Shiwei CHEN, Hongze YU, Shuai GU, Yixuan WANG, Xiang HUANG, Hejing QI</li>
-                    <li><b>在读本科生:</b> 陈思远 张恒瑞 仲宇晨 | <b>Undergraduate student:</b> Siyuan CHEN, Hengrui ZHANG, Yuchen ZHONG</li>
-                    <li><b>已毕业学生:</b> 朱熠尘(学士,2026), 江卓轩(学士,2026), 范宁波(博士,2025), 王鑫(博士,2024); 夏梦慧(硕士,2025), 匡均琳(硕士,2025), 徐世纪(硕士,2024), 罗海峰(硕士,2024), 张业辉(硕士,2022); 李思垠(学士,2023), 黄殿程 (学士,2021) | <b>Graduated student:</b> Yichen ZHU (B.S. 2026), Zhuoxuan JIANG (B.S. 2026), Ningbo FAN (Ph.D. 2025), Xin WANG (Ph.D.,2024); Menghui XIA (M.S.,2025), Junlin KUANG (M.S.,2025), Shiji XU (M.S.,2024), Haifeng LUO (M.S.,2024), Yehui ZHANG (M.S.,2022); Siyin LI (B.S.,2023), Diancheng HUANG (B.S.,2021)</li>
-                 </ul>
-            
+          <div class="col-md-12">
+           <h2 class="section-heading" id="people">成员|People</h2>
+          
+           <ul>
+             <li>
+               <b>课题组负责人 | PI:</b>
+               许彬（教授） Prof. Bin XU
+             </li>
+             <li>
+               <b>在读博士生 | Ph.D. students:</b>
+               马雪 Xue MA, 彭岩 Yan PENG
+             </li>
+             <li>
+               <b>在读硕士生 | Master's students:</b>
+               陈诗巍 Shiwei CHEN, 俞泓泽 Hongze YU, 顾帅 Shuai GU,
+               王义萱 Yixuan WANG, 黄湘 Xiang HUANG, 齐鹤静 Hejing QI
+             </li>
+             <li>
+               <b>在读本科生 | Undergraduate students:</b>
+               陈思远 Siyuan CHEN, 张恒瑞 Hengrui ZHANG, 仲宇晨 Yuchen ZHONG
+             </li>
+           </ul>
+          
+           <div style="margin-left: 40px;">
+           <ul style="margin: 0; padding: 0; list-style-type: disc;"><li><h3 class="subsection-heading">已毕业学生 | Alumni</h3></li></ul>
+          
+           <div class="row">
+             <!-- Alumni: Ph.D. -->
+             <div class="col-md-4">
+               <h4 class="subsection-heading">博士 | Ph.D.</h4>
+               <ul class="alumni-names" role="list">
+                 <li>范宁波 Ningbo FAN (2025)</li>
+                 <li>王鑫 Xin WANG (2024)</li>
+               </ul>
+             </div>
+          
+             <!-- Alumni: Master's -->
+             <div class="col-md-4">
+               <h4 class="subsection-heading">硕士 | M.S.</h4>
+               <ul class="alumni-names" role="list">
+                 <li>夏梦慧 Menghui XIA (2025)</li>
+                 <li>匡均琳 Junlin KUANG (2025)</li>
+                 <li>徐世纪 Shiji XU (2024)</li>
+                 <li>罗海峰 Haifeng LUO (2024)</li>
+                 <li>张业辉 Yehui ZHANG (2022)</li>
+               </ul>
+             </div>
+          
+             <!-- Alumni: Bachelor's -->
+             <div class="col-md-4">
+               <h4 class="subsection-heading">本科 | B.S.</h4>
+               <ul class="alumni-names" role="list">
+                 <li>朱熠尘 Yichen ZHU (2026)</li>
+                 <li>江卓轩 Zhuoxuan JIANG (2026)</li>
+                 <li>李思垠 Siyin LI (2023)</li>
+                 <li>黄殿程 Diancheng HUANG (2021)</li>
+               </ul>
+             </div>
+           </div>
+           </div>
           </div>
           <!-- Teaching -->
           <div class="col-md-12" >  
