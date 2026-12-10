@@ -59,6 +59,23 @@
   <script src="https://cdn.staticfile.net/twitter-bootstrap/3.3.6/js/bootstrap.min.js"></script>
   <link href='css?family=Oswald:700' rel='stylesheet' type='text/css'>
   <link href="https://cdn.staticfile.net/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css"> 
+
+  <!-- Spacing restored to the original single-page presentation. -->
+  <style>
+    /* Original section labels were followed by a 10px paragraph gap. */
+    h2.section-heading { margin-bottom: 10px; }
+    .profile-scholar { margin-bottom: 0; }
+
+    /* Preserve the original list indentation and blank line before papers. */
+    .selected-publications { padding-top: 20px; }
+    .full-publications-heading { margin-bottom: 30px; }
+    .publication-year { margin-left: 40px; }
+    .publication-list { margin-bottom: 30px; }
+    .publication-back-top { display: block; margin-left: 40px; margin-bottom: 20px; }
+
+    /* Recruitment headings sit directly above their introductory text. */
+    .recruitment-section .subsection-heading { margin-bottom: 0; }
+  </style>
 </head>
 <body>
 
@@ -113,7 +130,7 @@
               </p>
               <!-- <div style="margin-top:3%; text-align:justify;">       -->
               <!--<p><b>Email:</b> binxu19<i class="fa fa-at"></i>suda<i class="fa fa-circle" aria-hidden="true" style="font-size:3px;"></i>edu<i class="fa fa-circle" aria-hidden="true" style="font-size:3px;"></i>cn<br> -->
-              <p><a href="https://scholar.google.com/citations?user=bbwF4S0AAAAJ&hl=en" target="_blank">Google Scholar</a></p>  
+              <p class="profile-scholar"><a href="https://scholar.google.com/citations?user=bbwF4S0AAAAJ&hl=en" target="_blank">Google Scholar</a></p>  
               <div itemscope itemtype="https://schema.org/Person"><a itemprop="sameAs" content="https://orcid.org/0000-0002-0107-0727" href="https://orcid.org/0000-0002-0107-0727" target="orcid.widget" rel="me noopener noreferrer" style="vertical-align:top;"><img src="https://orcid.org/sites/default/files/images/orcid_16x16.png" style="width:1em;margin-right:.5em;" alt="ORCID iD icon">0000-0002-0107-0727</a></div>
               <!-- <dd><a href="files/Tapajit_Dey_CV.pdf" target="_blank">Download CV</a></dd> -->
               <!-- <dd><a href="files/Research Statement.pdf" target="_blank">Download Research Statement (Generic)</a></dd>
@@ -130,7 +147,7 @@
               <p>
                        We are a research group focusing on computational condensed matter physics, using density functional theory, effective Hamiltonian, statistical physics, transport theory and computational techniques to investigate materials of fundamental and technological interests. We are particularly interested in the first-principles-based studies of ferroelectrics, multiferroics, thermoelectric properties, and structural transformations.</p>
 
-                       从事计算凝聚态物理研究和基础物理教学工作。已在SCI期刊发表论文100余篇，引用7000余次。担任PRL等学术期刊审稿人。
+                       <p>从事计算凝聚态物理研究和基础物理教学工作。已在SCI期刊发表论文100余篇。担任PRL等学术期刊审稿人。</p>
 
                        <p><b>研究领域</b>
                        <br>计算凝聚态物理。主要研究方向包括：
@@ -167,7 +184,7 @@
                     </ul>
             </div>
         </div>
-        <br>
+        <br><br>
         <!-- Skills, Expertise, Research Interests -->
           <div class="col-md-12" >  
             <h2 class="section-heading">基金项目</h2>
@@ -189,9 +206,9 @@
           <div class="col-md-12" >
             <h2 class="section-heading" id="research">科研|Research</h2>
             
-              本课题组致力于发展和应用基于第一性原理的计算方法，如密度泛函理论（Density Functional Theory）、有效哈密顿方法（effective Hamiltonian method）、机器学习势等，研究与应用相关的材料基本性质。研究兴趣侧重于从机理上理解已知材料和设计具有特殊性质或可实现特殊功能的新材料，如铁电、多铁、磁性、热电材料等。
+              <p>本课题组致力于发展和应用基于第一性原理的计算方法，如密度泛函理论、有效哈密顿方法、机器学习势等，研究与应用相关的材料基本性质。研究兴趣侧重于从机理上理解已知材料和设计具有特殊性质或可实现特殊功能的新材料，如铁电、多铁、磁性、热电材料等。</p>
 
-              Our research is to use first-principles-based techniques such as density functional theory, effective Hamiltonian, machine-learning interatomic potentials, and phenomenological method to study materials of fundamental and technological interests. I am interested in understanding and designing materials with intriguing properties and functionalities, e.g., ferroelectrics, multiferroics, and thermoelectrics. Another goal is to develop or improve computational methodologies to achieve state-of-the-art accuracy and efficiency.
+              <p>Our research is to use first-principles-based techniques such as density functional theory, effective Hamiltonian, machine-learning interatomic potentials, and phenomenological method to study materials of fundamental and technological interests. I am interested in understanding and designing materials with intriguing properties and functionalities, e.g., ferroelectrics, multiferroics, and thermoelectrics. Another goal is to develop or improve computational methodologies to achieve state-of-the-art accuracy and efficiency.</p>
 
           </div>
           <!-- People -->
@@ -239,7 +256,7 @@
           <h2 class="section-heading" id="publications">Publications</h2>
             
                        <h3 class="subsection-heading">Selected Publications</h3>
-                       <ul>
+                       <ul class="selected-publications">
                        
                          <li>Polar-Displacement Mechanism for Negative Poisson’s Ratio in Ferroelectric Perovskites
                          <br><span class="publication-authors"><b>Xue Ma</b>, Jinjing Zhang, Lianhua He, Shuai Yang, Fei Li*, and <b>Bin Xu*</b></span>
@@ -278,7 +295,7 @@
                        <br>
                        <a href="#top">Back to top</a>
             
-                       <h3 class="subsection-heading">Full list of Publications</h3>
+                       <h3 class="subsection-heading full-publications-heading">Full list of Publications</h3>
                        <h4 class="publication-year">2026</h4>
 <ol reversed start="128" class="publication-list">
 <li>Origin of the absence of the magnetic cycloid in supertetragonal BiFeO<sub>3</sub>
@@ -833,7 +850,7 @@
                          <br><a href="http://aip.scitation.org/doi/abs/10.1063/1.2128044?journalCode=jap" target="_blank">J. Appl. Phys. 98(9), 094312, (2005)</a>
                          </li>
 </ol>
-<a href="#top">Back to top</a>
+<a class="publication-back-top" href="#top">Back to top</a>
           <!--<div class="model-box">
             <iframe class="model" src="papers.html" frameborder="0" allowfullscreen="" ></iframe>
           </div> -->
@@ -841,12 +858,12 @@
 
         </div>
           <!-- Opening -->
-          <div class="col-md-12" >
+          <div class="col-md-12 recruitment-section" >
             <h2 class="section-heading" id="opening">招生|Opening</h2>
             
-                       课题组致力于凝聚态物理方向的计算研究，注重计算方法的开发和应用第一性原理方法解决前沿问题，与国内外高水平理论和实验组保持密切合作。
+                       <p>课题组致力于凝聚态物理方向的计算研究，注重计算方法的开发和应用第一性原理方法解决前沿问题，与国内外高水平理论和实验组保持密切合作。</p>
                        <h3 class="subsection-heading">招收博士/硕士研究生</h3>
-                       <br>欢迎对计算感兴趣的同学报考并加入课题组。具体要求：
+                       <p>欢迎对计算感兴趣的同学报考并加入课题组。具体要求：</p>
                        <ul>
                          <li>物理、材料或化学背景</li>
                          <li>有钻研精神、对学习和工作积极主动</li>
@@ -856,14 +873,18 @@
                        </ul>
 
                        <h3 class="subsection-heading">招收本科生</h3>
-                       <br>欢迎对科研有兴趣的本科同学来课题组学习交流。
+                       <p class="recruitment-short">欢迎对科研有兴趣的本科同学来课题组学习交流。<br></p>
+
+
                        
 
                        <p>与多个国外理论研究组有良好的合作关系，可推荐联合培养、交流或出国深造。
                        <br>欢迎来信垂询！(binxu19[at]suda[dot]edu[dot]cn)
 
                        </p><h3 class="subsection-heading">招聘青年教师</h3>
-                       <br>课题组拟招聘1名青年学者加入研究团队，苏州大学优秀青年学者岗位。请邮件发送简历并与我联系。
+                       <p class="recruitment-short">课题组拟招聘1名青年学者加入研究团队，苏州大学优秀青年学者岗位。请邮件发送简历并与我联系。<br></p>
+
+
                        
 
                        <br>
